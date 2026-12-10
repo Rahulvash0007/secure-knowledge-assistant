@@ -1,0 +1,11 @@
+.venv
+__pycache__
+.pytest_cache
+.git
+extracted
+*.zip
+logs
+data/qdrant
+eval/results
+tests
+**/__pycache__

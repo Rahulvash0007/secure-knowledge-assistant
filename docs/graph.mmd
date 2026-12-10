@@ -1,0 +1,14 @@
+flowchart TD
+  startNode([start]) --> route
+  route -->|knowledge| retrieve
+  route -->|smalltalk| smalltalk
+  retrieve --> grade
+  grade -->|relevant| generate
+  grade -->|not relevant, first try| rewrite
+  grade -->|not relevant, after rewrite| refuse
+  rewrite --> retrieve
+  generate --> validate
+  validate -->|cited and supported| finishNode([end])
+  validate -->|otherwise| refuse
+  refuse --> finishNode
+  smalltalk --> finishNode

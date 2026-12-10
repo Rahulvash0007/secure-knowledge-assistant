@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+data/qdrant/
+logs/*.jsonl
+eval/results/*.json
+extracted/
+*.zip
+.DS_Store
+dist/
+*.egg-info/
